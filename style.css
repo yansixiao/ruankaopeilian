@@ -1,0 +1,22 @@
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#f6f7f9;color:#1c2430}
+header{padding:20px 16px 4px;max-width:860px;margin:auto}h1{margin:0;font-size:26px}.sub{color:#667;margin:6px 0 0;font-size:14px}
+nav{max-width:860px;margin:14px auto 0;padding:0 16px;display:flex;gap:6px;flex-wrap:wrap}
+nav button{border:1px solid #ccd;background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer;font-size:14px}
+nav button.on{background:#2456c8;color:#fff;border-color:#2456c8}
+main{max-width:860px;margin:14px auto;padding:0 16px 30px}
+.card{background:#fff;border:1px solid #e2e6ee;border-radius:14px;padding:16px;margin-bottom:12px}
+.card h2{margin:0 0 8px;font-size:18px}.card h3{margin:14px 0 6px;font-size:15px}
+.muted{color:#778;font-size:13px}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn{background:#2456c8;color:#fff;border:0;border-radius:10px;padding:9px 16px;cursor:pointer;font-size:15px}
+.btn.ghost{background:#fff;color:#2456c8;border:1px solid #2456c8}.btn.small{padding:5px 10px;font-size:13px}
+.bar{height:12px;background:#e8ecf3;border-radius:6px;overflow:hidden;margin:6px 0}
+.bar>i{display:block;height:100%;background:#f0a13c}.bar.done>i{background:#2da44e}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:1px solid #ccd;border-radius:10px;padding:11px 13px;margin:7px 0;cursor:pointer;font-size:15px}
+.opt.right{border-color:#2da44e;background:#e9f7ee}.opt.wrong{border-color:#d33;background:#fdecec}
+.tag{display:inline-block;background:#eef2fb;color:#2456c8;border-radius:6px;padding:1px 7px;font-size:12px;margin-right:5px}
+.tag.red{background:#fdecec;color:#c22}.tag.green{background:#e9f7ee;color:#1d7a3a}
+input[type=text],input[type=password],textarea,select{width:100%;border:1px solid #ccd;border-radius:10px;padding:9px 11px;font-size:14px;margin:5px 0 11px}
+textarea{min-height:90px}label{font-size:13px;color:#556}
+pre{white-space:pre-wrap;background:#f6f7f9;border-radius:10px;padding:12px;font-size:13px}
+footer{max-width:860px;margin:auto;padding:0 16px 26px;color:#99a;font-size:12px}
+.blockitem{display:flex;justify-content:space-between;padding:9px 4px;border-bottom:1px solid #eef;cursor:pointer}
